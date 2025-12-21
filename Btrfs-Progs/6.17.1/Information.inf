@@ -14,7 +14,7 @@ DEPENDENCIES
         @BaseLibraries-Main:Lzo>=2.10.0
         @FileSystems-Main:E2fsprogs>=1.47.0
         @FileSystems-Main:Eudev>=3.2.14
-        @ProgrammingTools-Main:Setuptools>=75.3.0
+        @ProgrammingTools-Main:Setuptools>=75.3.0(Python-3.13)
 KERNELDEPENDENCIES
     CONFIG_BTRFS_FS
 OPTIONS
