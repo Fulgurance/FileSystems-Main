@@ -31,10 +31,4 @@ class Target < ISM::Software
                         environment:    {"DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}"})
     end
 
-    def deploy
-        super
-
-        runChmodCommand("u+s /usr/bin/fusermount3")
-    end
-
 end
