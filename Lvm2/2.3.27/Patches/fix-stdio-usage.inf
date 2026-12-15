@@ -1,0 +1,14 @@
+ID
+    fix-stdio-usage
+TITLE
+    fix stdio usage
+DESCRIPTION
+    Changes lib/commands/toolcontext.c, tools/lvmcmdline.c.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    cedd690408fe015662022c75da84725fa3b62f1b473a23d1dcda218d9944ea64cb6f46628d8eb749d6274f6c58b189f45953fc73d6500f0b054455bfbea495de
+ORDER
+    10
+STRIPLEVEL
+    1
