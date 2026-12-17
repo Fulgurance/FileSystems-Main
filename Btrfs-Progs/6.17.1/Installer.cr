@@ -18,23 +18,20 @@ class Target < ISM::Software
                                     --disable-static            \
                                     --disable-documentation     \
                                     #{backtrace}",
-                        path:       buildDirectoryPath,
-                        environment: {"PYTHON" => "/usr/bin/python3"})
+                        path:       buildDirectoryPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath,
-                        environment: {"PYTHON" => "/usr/bin/python3"})
+        makeSource(path: buildDirectoryPath)
     end
 
     def prepareInstallation
         super
 
         makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
-                    path:       buildDirectoryPath,
-                        environment: {"PYTHON" => "/usr/bin/python3"})
+                    path:       buildDirectoryPath)
     end
 
 end
