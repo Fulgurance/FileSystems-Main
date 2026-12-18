@@ -220,3 +220,23 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/lib/udev/dmi_memory_id
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib/udev/fido_id
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
