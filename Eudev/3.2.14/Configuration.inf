@@ -2,6 +2,10 @@ FILES
     path: /etc/udev/udev.conf
     description: Device manager
     format: assignment
+    separator: =
+    comments:
+        #
+    quotation: double
     entries:
         keyword: udev_log
         description: Device event logging level
