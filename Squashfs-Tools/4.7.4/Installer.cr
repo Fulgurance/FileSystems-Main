@@ -9,7 +9,7 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments:  "INSTALL_PREFIX=\"#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr\"   \
+        makeSource( arguments:  "INSTALL_PREFIX=\"#{builtSoftwareDirectoryPath}#{rootPath}/usr\"   \
                                 GZIP_SUPPORT=#{option("Gzip") ? "1" : "0"}                                      \
                                 LZ4_SUPPORT=#{option("Lz4") ? "1" : "0"}                                        \
                                 LZMA_XZ_SUPPORT=1                                                               \
@@ -23,7 +23,7 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "INSTALL_PREFIX=\"#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr\" USE_PREBUILT_MANPAGES=y install",
+        makeSource( arguments:  "INSTALL_PREFIX=\"#{builtSoftwareDirectoryPath}#{rootPath}/usr\" USE_PREBUILT_MANPAGES=y install",
                     path:       buildDirectoryPath)
     end
 

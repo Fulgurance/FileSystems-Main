@@ -27,16 +27,16 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
         runGunzipCommand(   arguments:  "libext2fs.info.gz",
-                            path:       "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/share/info/")
+                            path:       "#{builtSoftwareDirectoryPath}#{rootPath}/usr/share/info/")
 
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libcom_err.a")
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libe2p.a")
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libext2fs.a")
-        deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libss.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libcom_err.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libe2p.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libext2fs.a")
+        deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libss.a")
     end
 
     def deploy

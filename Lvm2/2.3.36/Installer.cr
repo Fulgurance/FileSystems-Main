@@ -19,7 +19,7 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
         if option("Openrc")
@@ -41,7 +41,7 @@ class Target < ISM::Software
             prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Lvmpolld-Init.d",
                                                 name:   "lvmpolld")
 
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/udev/rules.d/69-dm-lvm.rules")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/udev/rules.d/69-dm-lvm.rules")
         end
     end
 
