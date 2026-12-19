@@ -15,14 +15,8 @@ DEPENDENCIES
         @Utilities-Main:Gperf>=3.1.0
         @Utilities-Main:Kmod>=29.0.0
         @BaseLibraries-Main:Zlib>=1.2.11
-KERNELDEPENDENCIES
 OPTIONS
     name: Openrc
     description: Enable openrc support
     dependencies:
         @InitSystems-Main:Openrc>=0.46.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

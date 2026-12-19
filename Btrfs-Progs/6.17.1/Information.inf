@@ -21,7 +21,6 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Reiserfs
     description: Enable reiserfs support
-    dependencies:
     kernelDependencies:
         CONFIG_REISERFS_FS
         CONFIG_REISERFS_FS_XATTR
@@ -29,10 +28,5 @@ OPTIONS
 
     name: PosixAcl
     description: Enable posix access control lists support
-    dependencies:
     kernelDependencies:
         CONFIG_BTRFS_FS_POSIX_ACL
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
