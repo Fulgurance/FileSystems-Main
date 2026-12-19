@@ -11,10 +11,10 @@ DESCRIPTION
 WEBSITE
     https://github.com/eudev-project/eudev
 DEPENDENCIES
-        @FileSystems-Main:Udev-Init-Scripts>=35.0.0
-        @Utilities-Main:Gperf>=3.1.0
-        @Utilities-Main:Kmod>=29.0.0
-        @BaseLibraries-Main:Zlib>=1.2.11
+    @FileSystems-Main:Udev-Init-Scripts>=35.0.0
+    @Utilities-Main:Gperf>=3.1.0
+    @Utilities-Main:Kmod>=29.0.0
+    @BaseLibraries-Main:Zlib>=1.2.11
 OPTIONS
     name: Openrc
     description: Enable openrc support

@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     http://e2fsprogs.sourceforge.net/
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0

@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/dosfstools/dosfstools
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0
 KERNELDEPENDENCIES
     CONFIG_MSDOS_FS
     CONFIG_VFAT_FS

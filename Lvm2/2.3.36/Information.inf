@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://sourceware.org/lvm2/
 DEPENDENCIES
-        @BaseLibraries-Main:Libaio>=0.3.113
-        @FileSystems-Main:Eudev>=3.2.14
+    @BaseLibraries-Main:Libaio>=0.3.113
+    @FileSystems-Main:Eudev>=3.2.14
 KERNELDEPENDENCIES
     CONFIG_BLK_DEV
     CONFIG_MD

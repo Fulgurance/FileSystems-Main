@@ -11,6 +11,6 @@ DESCRIPTION
 WEBSITE
     https://github.com/tuxera/ntfs-3g
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0
 KERNELDEPENDENCIES
     CONFIG_FUSE_FS

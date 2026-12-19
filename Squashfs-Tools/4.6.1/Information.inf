@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/plougher/squashfs-tools
 DEPENDENCIES
-        @BaseLibraries-Main:Lzo>=2.10.0
+    @BaseLibraries-Main:Lzo>=2.10.0
 KERNELDEPENDENCIES
     CONFIG_SQUASHFS_FS
 OPTIONS
