@@ -1,5 +1,3 @@
-PORT
-    FileSystems-Main
 NAME
     Squashfs-Tools
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Tools to create and extract Squashfs filesystems
+    Builds and extracts compressed read-only SquashFS images for software distribution.
 WEBSITE
     https://github.com/plougher/squashfs-tools
 DEPENDENCIES
@@ -38,3 +36,5 @@ OPTIONS
     active: true
     dependencies:
         @Archivers-Main:Zstd>=1.5.5
+COMPONENTS
+    name: FileSystem

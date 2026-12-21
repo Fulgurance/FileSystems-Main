@@ -1,5 +1,3 @@
-PORT
-    FileSystems-Main
 NAME
     E2fsprogs
 VERSION
@@ -7,8 +5,10 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Filesystem utilities for use with the ext2, ext3 and ext4 filesystems
+    Creates and repairs ext2, ext3 and ext4 file systems and adjusts their parameters.
 WEBSITE
     http://e2fsprogs.sourceforge.net/
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+COMPONENTS
+    name: FileSystem
