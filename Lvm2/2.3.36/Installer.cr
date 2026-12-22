@@ -3,52 +3,52 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr      \
+        runConfigureCommand(arguments:  "--prefix=/usr      \
                                     --enable-cmdlib     \
                                     --enable-pkgconfig  \
                                     --enable-udev_sync",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        if option("Openrc")
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Device-Mapper-Init.d",
+        if option(name: "Openrc")
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Device-Mapper-Init.d",
                                                 name:   "device-mapper")
 
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Dmeventd-Init.d",
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Dmeventd-Init.d",
                                                 name:   "dmeventd")
 
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Lvm-Monitoring-Init.d",
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Lvm-Monitoring-Init.d",
                                                 name:   "lvm-monitoring")
 
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Lvm-Init.d",
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Lvm-Init.d",
                                                 name:   "lvm")
 
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Lvmlockd-Init.d",
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Lvmlockd-Init.d",
                                                 name:   "lvmlockd")
 
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Lvmpolld-Init.d",
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Lvmpolld-Init.d",
                                                 name:   "lvmpolld")
 
-            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/udev/rules.d/69-dm-lvm.rules")
+            deleteFile(path: "#{stagedPath}/usr/lib/udev/rules.d/69-dm-lvm.rules")
         end
     end
 
     def deploy
         if autoDeployServices
-            if option("Openrc")
-                runRcUpdateCommand("add lvm default")
+            if option(name: "Openrc")
+                runRcUpdateCommand(arguments: "add lvm default")
             end
         end
     end

@@ -3,28 +3,28 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr      \
+        runConfigureCommand(arguments:  "--prefix=/usr      \
                                     --bindir=/usr/sbin  \
                                     --sysconfdir=/etc   \
                                     --enable-manpages   \
                                     --disable-static",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        if option("Openrc")
-            prepareOpenrcServiceInstallation(   path:   "#{workDirectoryPath}/Udev-Postmount-Init.d",
+        if option(name: "Openrc")
+            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Udev-Postmount-Init.d",
                                                 name:   "udev-postmount")
         end
     end
@@ -32,14 +32,14 @@ class Target < ISM::Software
     def install
         super
 
-        runUdevadmCommand("hwdb --update")
+        runUdevadmCommand(arguments: "hwdb --update")
     end
 
     def deploy
         if autoDeployServices
-            if option("Openrc")
-                runRcUpdateCommand("add udev sysinit")
-                runRcUpdateCommand("add udev-trigger sysinit")
+            if option(name: "Openrc")
+                runRcUpdateCommand(arguments: "add udev sysinit")
+                runRcUpdateCommand(arguments: "add udev-trigger sysinit")
             end
         end
     end
