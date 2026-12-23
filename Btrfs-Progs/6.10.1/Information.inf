@@ -15,15 +15,9 @@ DEPENDENCIES
     @FileSystems-Main:Eudev>=3.2.14
     @ProgrammingTools-Main:Setuptools>=75.3.0
 KERNELDEPENDENCIES
+    CONFIG_BLOCK
     CONFIG_BTRFS_FS
 OPTIONS
-    name: Reiserfs
-    description: Enable reiserfs support
-    kernelDependencies:
-        CONFIG_REISERFS_FS
-        CONFIG_REISERFS_FS_XATTR
-        CONFIG_REISERFS_FS_POSIX_ACL
-
     name: PosixAcl
     description: Enable posix access control lists support
     kernelDependencies:

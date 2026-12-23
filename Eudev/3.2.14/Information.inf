@@ -13,6 +13,12 @@ DEPENDENCIES
     @Utilities-Main:Gperf>=3.1.0
     @Utilities-Main:Kmod>=29.0.0
     @BaseLibraries-Main:Zlib>=1.2.11
+KERNELDEPENDENCIES
+    CONFIG_NET
+    CONFIG_UNIX
+    CONFIG_SYSFS
+    CONFIG_DEVTMPFS
+    CONFIG_INOTIFY_USER
 OPTIONS
     name: Openrc
     description: Enable openrc support
