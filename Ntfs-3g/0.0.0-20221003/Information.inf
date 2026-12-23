@@ -14,3 +14,13 @@ KERNELDEPENDENCIES
     CONFIG_FUSE_FS
 COMPONENTS
     name: FileSystem
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --with-fuse=internal --disable-doc
+    phases: Configure

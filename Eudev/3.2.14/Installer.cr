@@ -3,12 +3,13 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr      \
-                                    --bindir=/usr/sbin  \
-                                    --sysconfdir=/etc   \
-                                    --enable-manpages   \
-                                    --disable-static",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr      \
+                                 --bindir=/usr/sbin  \
+                                 --sysconfdir=/etc   \
+                                 --enable-manpages   \
+                                 --disable-static",
+                     path: buildPath)
     end
 
     def build

@@ -3,11 +3,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr      \
-                                    --enable-cmdlib     \
-                                    --enable-pkgconfig  \
-                                    --enable-udev_sync",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr      \
+                                 --enable-cmdlib     \
+                                 --enable-pkgconfig  \
+                                 --enable-udev_sync",
+                     path: buildPath)
     end
 
     def build

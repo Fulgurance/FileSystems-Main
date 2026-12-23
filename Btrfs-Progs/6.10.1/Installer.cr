@@ -14,11 +14,12 @@ class Target < ISM::Software
 
         backtrace = (usingGlibc ? "--enable-backtrace" : "--disable-backtrace")
 
-        runConfigureCommand(arguments:  "--prefix=/usr              \
-                                    --disable-static            \
-                                    --disable-documentation     \
-                                    #{backtrace}",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr              \
+                                 --disable-static            \
+                                 --disable-documentation     \
+                                 #{backtrace}",
+                     path: buildPath)
     end
 
     def build

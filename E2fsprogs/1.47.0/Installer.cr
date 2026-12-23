@@ -8,14 +8,15 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr      \
-                                    --sysconfdir=/etc   \
-                                    --enable-elf-shlibs \
-                                    --disable-libblkid  \
-                                    --disable-libuuid   \
-                                    --disable-uuidd     \
-                                    --disable-fsck",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr      \
+                                 --sysconfdir=/etc   \
+                                 --enable-elf-shlibs \
+                                 --disable-libblkid  \
+                                 --disable-libuuid   \
+                                 --disable-uuidd     \
+                                 --disable-fsck",
+                     path: buildPath)
     end
 
     def build
@@ -30,7 +31,7 @@ class Target < ISM::Software
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
                     path:       buildPath)
 
-        runGunzipCommand(   arguments:  "libext2fs.info.gz",
+        decompressFile(file:  "libext2fs.info.gz",
                             path:       "#{stagedPath}/usr/share/info/")
 
         deleteFile(path: "#{stagedPath}/usr/lib/libcom_err.a")

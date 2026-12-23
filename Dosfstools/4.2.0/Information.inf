@@ -15,3 +15,13 @@ KERNELDEPENDENCIES
     CONFIG_VFAT_FS
 COMPONENTS
     name: FileSystem
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --enable-compat-symlinks --mandir=/usr/share/man --disable-doc
+    phases: Configure
