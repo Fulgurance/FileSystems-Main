@@ -11,7 +11,7 @@ WEBSITE
 DEPENDENCIES
     @BaseLibraries-Main:Lzo>=2.10.0
 KERNELDEPENDENCIES
-    CONFIG_SQUASHFS_FS
+    CONFIG_SQUASHFS
 OPTIONS
     name: Gzip
     description: Enable gzip support

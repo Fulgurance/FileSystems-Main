@@ -10,5 +10,9 @@ WEBSITE
     http://e2fsprogs.sourceforge.net/
 DEPENDENCIES
     @ProgrammingTools-Main:Pkgconf>=2.3.0
+KERNELDEPENDENCIES
+    CONFIG_EXT4_FS
+    CONFIG_EXT4_FS_POSIX_ACL
+    CONFIG_EXT4_FS_SECURITY
 COMPONENTS
     name: FileSystem
