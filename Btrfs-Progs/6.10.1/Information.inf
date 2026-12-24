@@ -10,7 +10,7 @@ WEBSITE
     https://github.com/kdave/btrfs-progs
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-    @BaseLibraries-Main:Lzo>=2.10.0
+    @BaseLibraries-Main:Lzo>=2.10
     @FileSystems-Main:E2fsprogs>=1.47.0
     @FileSystems-Main:Eudev>=3.2.14
     @ProgrammingTools-Main:Setuptools>=75.3.0
