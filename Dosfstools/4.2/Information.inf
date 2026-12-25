@@ -13,8 +13,6 @@ DEPENDENCIES
 KERNELDEPENDENCIES
     CONFIG_MSDOS_FS
     CONFIG_VFAT_FS
-COMPONENTS
-    name: FileSystem
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -25,3 +23,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --enable-compat-symlinks --mandir=/usr/share/man --disable-doc
     phases: Configure
+CAPABILITIES
+    name: Storage.FileSystem.Fat32

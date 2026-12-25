@@ -22,8 +22,6 @@ OPTIONS
     description: Enable posix access control lists support
     kernelDependencies:
         CONFIG_BTRFS_FS_POSIX_ACL
-COMPONENTS
-    name: FileSystem
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -34,3 +32,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --disable-static --disable-documentation {{--enable-backtrace|--disable-backtrace}}
     phases: Configure
+CAPABILITIES
+    name: Storage.FileSystem.Btrfs

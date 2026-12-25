@@ -17,3 +17,5 @@ DEPENDENCIES
     @BaseLibraries-Main:Lz4>=1.9.4
 KERNELDEPENDENCIES
     CONFIG_BCACHEFS_FS
+CAPABILITIES
+    name: Storage.FileSystem.Bcachefs

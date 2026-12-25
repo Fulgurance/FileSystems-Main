@@ -36,5 +36,5 @@ OPTIONS
     active: true
     dependencies:
         @Archivers-Main:Zstd>=1.5.5
-COMPONENTS
-    name: FileSystem
+CAPABILITIES
+    name: Storage.FileSystem.Squashfs

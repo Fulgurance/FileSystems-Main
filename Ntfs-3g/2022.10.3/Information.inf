@@ -12,8 +12,6 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
 KERNELDEPENDENCIES
     CONFIG_FUSE_FS
-COMPONENTS
-    name: FileSystem
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -24,3 +22,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --disable-static --with-fuse=internal --disable-doc
     phases: Configure
+CAPABILITIES
+    name: Storage.FileSystem.Ntfs

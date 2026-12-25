@@ -29,8 +29,6 @@ OPTIONS
     description: Enable openrc support
     dependencies:
         @InitSystems-Main:Openrc>=0.46.0
-COMPONENTS
-    name: FileSystem
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -78,3 +76,5 @@ SERVICES
     option: Openrc
     definitions:
         Openrc: Work/Lvmpolld-Init.d
+CAPABILITIES
+    name: Storage.Volume.Lvm

@@ -14,8 +14,6 @@ KERNELDEPENDENCIES
     CONFIG_EXT4_FS
     CONFIG_EXT4_FS_POSIX_ACL
     CONFIG_EXT4_FS_SECURITY
-COMPONENTS
-    name: FileSystem
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -26,3 +24,5 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --sysconfdir=/etc --enable-elf-shlibs --disable-libblkid --disable-libuuid --disable-uuidd --disable-fsck
     phases: Configure
+CAPABILITIES
+    name: Storage.FileSystem.Ext4
