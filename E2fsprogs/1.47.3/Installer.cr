@@ -40,11 +40,4 @@ class Target < ISM::Software
         deleteFile(path: "#{stagedPath}/usr/lib/libss.a")
     end
 
-    def deploy
-        super
-
-        runInstallInfoCommand(arguments:    "--dir-file=/usr/share/info/dir \
-                                            /usr/share/info/libext2fs.info")
-    end
-
 end

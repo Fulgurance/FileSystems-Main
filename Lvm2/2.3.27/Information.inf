@@ -41,3 +41,40 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --enable-cmdlib --enable-pkgconfig --enable-udev_sync
     phases: Configure
+SERVICES
+    name: device-mapper
+    stage: Default
+    activation: Manual
+    option: Openrc
+    definitions:
+        Openrc: Work/Device-Mapper-Init.d
+    name: dmeventd
+    stage: Default
+    activation: Manual
+    option: Openrc
+    definitions:
+        Openrc: Work/Dmeventd-Init.d
+    name: lvm-monitoring
+    stage: Default
+    activation: Manual
+    option: Openrc
+    definitions:
+        Openrc: Work/Lvm-Monitoring-Init.d
+    name: lvm
+    stage: Default
+    activation: Automatic
+    option: Openrc
+    definitions:
+        Openrc: Work/Lvm-Init.d
+    name: lvmlockd
+    stage: Default
+    activation: Manual
+    option: Openrc
+    definitions:
+        Openrc: Work/Lvmlockd-Init.d
+    name: lvmpolld
+    stage: Default
+    activation: Manual
+    option: Openrc
+    definitions:
+        Openrc: Work/Lvmpolld-Init.d

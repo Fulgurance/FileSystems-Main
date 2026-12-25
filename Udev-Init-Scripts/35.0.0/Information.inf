@@ -10,3 +10,21 @@ WEBSITE
     https://gitweb.gentoo.org/proj/udev-gentoo-scripts.git
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass3)
+OPTIONS
+    name: Openrc
+    description: Register startup services with Openrc
+    dependencies:
+        @InitSystems-Main:Openrc>=0.46.0
+SERVICES
+    name: udev
+    stage: Sysinit
+    activation: Automatic
+    option: Openrc
+    definitions:
+        Openrc: Staged
+    name: udev-trigger
+    stage: Sysinit
+    activation: Automatic
+    option: Openrc
+    definitions:
+        Openrc: Staged

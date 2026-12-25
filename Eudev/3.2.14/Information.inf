@@ -24,6 +24,7 @@ OPTIONS
     description: Enable openrc support
     dependencies:
         @InitSystems-Main:Openrc>=0.46.0
+        @FileSystems-Main:Udev-Init-Scripts>=35.0.0(Openrc)
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
@@ -34,3 +35,10 @@ ALLOWEDARGUMENTS
     tool: Configure
     sequence: --prefix=/usr --bindir=/usr/sbin --sysconfdir=/etc --enable-manpages --disable-static
     phases: Configure
+SERVICES
+    name: udev-postmount
+    stage: Default
+    activation: Manual
+    option: Openrc
+    definitions:
+        Openrc: Work/Udev-Postmount-Init.d

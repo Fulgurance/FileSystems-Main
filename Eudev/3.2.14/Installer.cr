@@ -24,25 +24,6 @@ class Target < ISM::Software
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
                     path:       buildPath)
 
-        if option(name: "Openrc")
-            prepareOpenrcServiceInstallation(   path:   "#{workPath}/Udev-Postmount-Init.d",
-                                                name:   "udev-postmount")
-        end
-    end
-
-    def install
-        super
-
-        runUdevadmCommand(arguments: "hwdb --update")
-    end
-
-    def deploy
-        if autoDeployServices
-            if option(name: "Openrc")
-                runRcUpdateCommand(arguments: "add udev sysinit")
-                runRcUpdateCommand(arguments: "add udev-trigger sysinit")
-            end
-        end
     end
 
 end
