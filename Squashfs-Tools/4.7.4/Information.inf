@@ -12,10 +12,15 @@ DEPENDENCIES
     @BaseLibraries-Main:Lzo>=2.10
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Lzo>=2.10
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SQUASHFS

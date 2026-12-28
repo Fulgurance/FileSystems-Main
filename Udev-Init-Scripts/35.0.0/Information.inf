@@ -12,9 +12,13 @@ DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass3)
 BUILDDEPENDENCIES
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Openrc
@@ -30,6 +34,7 @@ SERVICES
     option: Openrc
     definitions:
         Openrc: Staged
+
     name: udev-trigger
     stage: Sysinit
     activation: Automatic

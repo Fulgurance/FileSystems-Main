@@ -10,14 +10,21 @@ WEBSITE
     http://e2fsprogs.sourceforge.net/
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Pkgconf>=2.3.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_EXT4_FS
+
     CONFIG_EXT4_FS_POSIX_ACL
+
     CONFIG_EXT4_FS_SECURITY
 ALLOWEDLOCALTOOLS
     name: Configure

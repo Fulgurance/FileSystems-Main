@@ -10,27 +10,45 @@ WEBSITE
     https://sourceware.org/lvm2/
 DEPENDENCIES
     @BaseLibraries-Main:Libaio>=0.3.113
+
     @FileSystems-Main:Eudev>=3.2.14
 BUILDDEPENDENCIES
     @BaseLibraries-Main:Libaio>=0.3.113
+
     @FileSystems-Main:Eudev>=3.2.14
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_BLK_DEV
+
     CONFIG_MD
+
     CONFIG_BLK_DEV_DM
+
     CONFIG_DM_CRYPT
+
     CONFIG_DM_SNAPSHOT
+
     CONFIG_DM_THIN_PROVISIONING
+
     CONFIG_DM_CACHE
+
     CONFIG_DM_MIRROR
+
     CONFIG_DM_ZERO
+
     CONFIG_DM_DELAY
+
     CONFIG_BLK_DEV_RAM
+
     CONFIG_MAGIC_SYSRQ
 OPTIONS
     name: Openrc
@@ -56,30 +74,35 @@ SERVICES
     option: Openrc
     definitions:
         Openrc: Work/Device-Mapper-Init.d
+
     name: dmeventd
     stage: Default
     activation: Manual
     option: Openrc
     definitions:
         Openrc: Work/Dmeventd-Init.d
+
     name: lvm-monitoring
     stage: Default
     activation: Manual
     option: Openrc
     definitions:
         Openrc: Work/Lvm-Monitoring-Init.d
+
     name: lvm
     stage: Default
     activation: Automatic
     option: Openrc
     definitions:
         Openrc: Work/Lvm-Init.d
+
     name: lvmlockd
     stage: Default
     activation: Manual
     option: Openrc
     definitions:
         Openrc: Work/Lvmlockd-Init.d
+
     name: lvmpolld
     stage: Default
     activation: Manual
