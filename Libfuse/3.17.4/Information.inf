@@ -8,8 +8,11 @@ DESCRIPTION
     Lets applications implement file systems in userspace through the Linux FUSE interface.
 WEBSITE
     https://github.com/libfuse/libfuse
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Meson>=1.6.0
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Ninja
 KERNELDEPENDENCIES
     CONFIG_FUSE_FS
     CONFIG_CUSE

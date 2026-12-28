@@ -15,6 +15,18 @@ DEPENDENCIES
     @SecurityLibraries-Main:Libsodium>=1.0.19
     @BaseLibraries-Main:Userspace-Rcu>=0.14.0
     @BaseLibraries-Main:Lz4>=1.9.4
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Libaio>=0.3.113
+    @ProgrammingLanguages-Main:Llvm>=16.0.5(Clang)
+    @SecuritySoftwares-Main:Keyutils>=1.6.1
+    @SecurityLibraries-Main:Libsodium>=1.0.19
+    @BaseLibraries-Main:Userspace-Rcu>=0.14.0
+    @BaseLibraries-Main:Lz4>=1.9.4
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_BCACHEFS_FS
 CAPABILITIES

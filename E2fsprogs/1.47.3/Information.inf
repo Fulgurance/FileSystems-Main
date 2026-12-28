@@ -8,8 +8,13 @@ DESCRIPTION
     Creates and repairs ext2, ext3 and ext4 file systems and adjusts their parameters.
 WEBSITE
     http://e2fsprogs.sourceforge.net/
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Pkgconf>=2.3.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_EXT4_FS
     CONFIG_EXT4_FS_POSIX_ACL

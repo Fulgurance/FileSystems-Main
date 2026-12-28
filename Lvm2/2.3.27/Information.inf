@@ -11,6 +11,14 @@ WEBSITE
 DEPENDENCIES
     @BaseLibraries-Main:Libaio>=0.3.113
     @FileSystems-Main:Eudev>=3.2.14
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Libaio>=0.3.113
+    @FileSystems-Main:Eudev>=3.2.14
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_BLK_DEV
     CONFIG_MD
@@ -28,6 +36,8 @@ OPTIONS
     name: Openrc
     description: Enable openrc support
     dependencies:
+        @InitSystems-Main:Openrc>=0.46.0
+    buildDependencies:
         @InitSystems-Main:Openrc>=0.46.0
 ALLOWEDLOCALTOOLS
     name: Configure

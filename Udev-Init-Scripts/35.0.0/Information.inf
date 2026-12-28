@@ -10,10 +10,18 @@ WEBSITE
     https://gitweb.gentoo.org/proj/udev-gentoo-scripts.git
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0(Pass3)
+BUILDDEPENDENCIES
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Openrc
     description: Register startup services with Openrc
     dependencies:
+        @InitSystems-Main:Openrc>=0.46.0
+    buildDependencies:
         @InitSystems-Main:Openrc>=0.46.0
 SERVICES
     name: udev

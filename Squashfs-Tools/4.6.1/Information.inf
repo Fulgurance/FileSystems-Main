@@ -10,6 +10,13 @@ WEBSITE
     https://github.com/plougher/squashfs-tools
 DEPENDENCIES
     @BaseLibraries-Main:Lzo>=2.10
+BUILDDEPENDENCIES
+    @BaseLibraries-Main:Lzo>=2.10
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_SQUASHFS
 OPTIONS
@@ -18,11 +25,15 @@ OPTIONS
     active: true
     dependencies:
         @Archivers-Main:Gzip>=1.12.0
+    buildDependencies:
+        @Archivers-Main:Gzip>=1.12.0
 
     name: Lz4
     description: Enable lz4 support
     active: true
     dependencies:
+        @BaseLibraries-Main:Lz4>=1.10.0
+    buildDependencies:
         @BaseLibraries-Main:Lz4>=1.10.0
 
     name: Xz
@@ -30,11 +41,15 @@ OPTIONS
     active: true
     dependencies:
         @Archivers-Main:Xz>=1.12.0
+    buildDependencies:
+        @Archivers-Main:Xz>=1.12.0
 
     name: Zstd
     description: Enable zstd support
     active: true
     dependencies:
+        @Archivers-Main:Zstd>=1.5.5
+    buildDependencies:
         @Archivers-Main:Zstd>=1.5.5
 CAPABILITIES
     name: Storage.FileSystem.Squashfs
