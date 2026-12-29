@@ -10,41 +10,25 @@ WEBSITE
     https://github.com/kdave/btrfs-progs
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-
     @BaseLibraries-Main:Lzo>=2.10
-
     @FileSystems-Main:E2fsprogs>=1.47.0
-
     @FileSystems-Main:Eudev>=3.2.14
-
     @ProgrammingTools-Main:Setuptools>=75.3.0
 BUILDDEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-
     @BaseLibraries-Main:Lzo>=2.10
-
     @FileSystems-Main:E2fsprogs>=1.47.0
-
     @FileSystems-Main:Eudev>=3.2.14
-
     @ProgrammingTools-Main:Setuptools>=75.3.0
-
     @ProgrammingTools-Main:Autoconf
-
     @ProgrammingTools-Main:Automake
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 KERNELDEPENDENCIES
     CONFIG_BLOCK
-
     CONFIG_BTRFS_FS
 OPTIONS
     name: PosixAcl
