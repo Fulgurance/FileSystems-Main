@@ -35,3 +35,5 @@ ALLOWEDARGUMENTS
     phases: Configure
 PROVIDES
     name: ErofsImageCreation
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

@@ -32,3 +32,5 @@ ALLOWEDARGUMENTS
     phases: Configure
 CAPABILITIES
     name: Storage.FileSystem.Fat32
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

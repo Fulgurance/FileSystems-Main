@@ -47,3 +47,5 @@ ALLOWEDARGUMENTS
     phases: Configure
 CAPABILITIES
     name: Storage.FileSystem.Btrfs
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

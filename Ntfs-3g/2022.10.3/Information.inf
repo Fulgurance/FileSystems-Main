@@ -31,3 +31,5 @@ ALLOWEDARGUMENTS
     phases: Configure
 CAPABILITIES
     name: Storage.FileSystem.Ntfs
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

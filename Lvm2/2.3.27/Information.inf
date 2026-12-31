@@ -113,3 +113,5 @@ ADDITIONALSOURCES
     option: Openrc
 PROVIDES
     name: DeviceMapperManagement
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
